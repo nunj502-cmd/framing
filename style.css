@@ -1,0 +1,320 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f8f3;
+    color: #263b2c;
+}
+
+/* Navigation bar */
+.navbar {
+    background: #174d30;
+    color: white;
+    padding: 18px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.navbar nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.navbar nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.navbar nav a:hover {
+    color: #b7e5a9;
+}
+
+/* Hero section */
+.hero {
+    min-height: 390px;
+    background:
+      linear-gradient(90deg, rgba(10, 49, 25, .88),
+      rgba(10, 49, 25, .3)),
+      url("https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1600")
+      center/cover;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    color: #c7f0a9;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #e9b949;
+    color: #183b24;
+    text-decoration: none;
+    padding: 13px 25px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+/* Dashboard */
+.dashboard,
+.section {
+    padding: 55px 7%;
+}
+
+.dashboard h2,
+.section h2 {
+    text-align: center;
+    margin-bottom: 28px;
+    font-size: 28px;
+    color: #174d30;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.stat-card {
+    background: white;
+    text-align: center;
+    padding: 28px 15px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,.06);
+    border-bottom: 4px solid #4d985d;
+}
+
+.stat-card h3 {
+    font-size: 32px;
+    color: #31834b;
+    margin-bottom: 10px;
+}
+
+.stat-card p {
+    color: #68796b;
+}
+
+/* Search */
+#cropSearch {
+    display: block;
+    width: 100%;
+    max-width: 450px;
+    padding: 13px;
+    margin: 0 auto 25px;
+    border: 1px solid #cbd8cb;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+/* Cards */
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,.06);
+    border-top: 4px solid #4b985c;
+}
+
+.card h3 {
+    color: #23613a;
+    margin-bottom: 12px;
+    font-size: 19px;
+}
+
+.card p {
+    color: #69786c;
+    line-height: 1.7;
+    font-size: 14px;
+    margin-bottom: 7px;
+}
+
+.card a {
+    display: inline-block;
+    color: #287443;
+    margin-top: 12px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Market table */
+.table-container {
+    overflow-x: auto;
+    background: white;
+    border-radius: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 500px;
+}
+
+th, td {
+    padding: 16px;
+    text-align: left;
+    border-bottom: 1px solid #e5ece5;
+}
+
+th {
+    background: #1d6039;
+    color: white;
+}
+
+tr:hover {
+    background: #edf6ed;
+}
+
+.notice {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 12px;
+    color: #8b7950;
+}
+
+/* Weather */
+.weather-card {
+    max-width: 650px;
+    margin: auto;
+    padding: 30px;
+    background: white;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,.06);
+    line-height: 2;
+}
+
+/* Registration */
+.registration {
+    background: #e8f2e7;
+}
+
+form {
+    max-width: 550px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #cbd8cb;
+    border-radius: 6px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+button {
+    background: #22643c;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #174629;
+}
+
+#formMessage,
+#feedbackMessage {
+    text-align: center;
+    color: #26733d;
+    margin-top: 15px;
+}
+
+/* Footer */
+footer {
+    background: #153e28;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    line-height: 1.8;
+}
+
+/* Responsive design */
+@media (max-width: 850px) {
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .card-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .navbar {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 550px) {
+    .stats,
+    .card-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .navbar nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .dashboard,
+    .section {
+        padding: 35px 5%;
+    }
+}

@@ -1,0 +1,115 @@
+{
+  "crops": [
+    {
+      "id": 1,
+      "name": "Rice",
+      "season": "Kharif",
+      "soil": "Clayey soil",
+      "water": "High",
+      "duration": "120-150 days",
+      "tip": "Maintain proper water levels."
+    },
+    {
+      "id": 2,
+      "name": "Ragi",
+      "season": "Kharif",
+      "soil": "Red soil",
+      "water": "Low to medium",
+      "duration": "90-120 days",
+      "tip": "Suitable for rain-fed farming."
+    },
+    {
+      "id": 3,
+      "name": "Maize",
+      "season": "Kharif",
+      "soil": "Loamy soil",
+      "water": "Medium",
+      "duration": "90-110 days",
+      "tip": "Avoid waterlogging."
+    },
+    {
+      "id": 4,
+      "name": "Tomato",
+      "season": "Year-round",
+      "soil": "Well-drained soil",
+      "water": "Medium",
+      "duration": "90-120 days",
+      "tip": "Monitor crops regularly for pests."
+    },
+    {
+      "id": 5,
+      "name": "Groundnut",
+      "season": "Kharif",
+      "soil": "Sandy loam",
+      "water": "Low to medium",
+      "duration": "100-130 days",
+      "tip": "Avoid excess irrigation near harvest."
+    }
+  ],
+  "marketPrices": [
+    {
+      "crop": "Rice",
+      "market": "Bengaluru APMC",
+      "price": "2300",
+      "unit": "Per quintal"
+    },
+    {
+      "crop": "Ragi",
+      "market": "Ramanagara APMC",
+      "price": "3850",
+      "unit": "Per quintal"
+    },
+    {
+      "crop": "Maize",
+      "market": "Davangere APMC",
+      "price": "2150",
+      "unit": "Per quintal"
+    },
+    {
+      "crop": "Tomato",
+      "market": "Kolar APMC",
+      "price": "1800",
+      "unit": "Per quintal"
+    }
+  ],
+  "schemes": [
+    {
+      "name": "PM-KISAN",
+      "description": "Income support scheme for eligible farmer families.",
+      "url": "https://pmkisan.gov.in/"
+    },
+    {
+      "name": "Kisan Credit Card",
+      "description": "Provides eligible farmers access to agricultural credit.",
+      "url": "https://www.myscheme.gov.in/"
+    },
+    {
+      "name": "PM Fasal Bima Yojana",
+      "description": "Government crop insurance scheme.",
+      "url": "https://pmfby.gov.in/"
+    }
+  ],
+  "weather": {
+    "location": "Sample farming region",
+    "temperature": "28°C",
+    "condition": "Partly cloudy",
+    "rainChance": "30%"
+  },
+  "farmers": [
+    {
+      "id": 1797487853252,
+      "name": "Shaik Juned Ahammad",
+      "phone": "44445655",
+      "village": "dff",
+      "landSize": 52,
+      "crops": "2."
+    }
+  ],
+  "feedback": [
+    {
+      "id": 1797478061521,
+      "name": "Shaik Juned Ahammad",
+      "message": "good"
+    }
+  ]
+}
